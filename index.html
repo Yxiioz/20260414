@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>時光記憶圖譜</title>
+  <script src="libraries/p5.min.js"></script>
+  <script src="libraries/p5.sound.min.js"></script>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      display: flex;
+      height: 100vh;
+      background-color: #1a1a2e; /* 深色背景，襯托生長的光芒 */
+      color: white;
+      font-family: "Microsoft JhengHei", sans-serif;
+    }
+    #canvas-container {
+      width: 40%;
+      height: 100vh;
+      position: relative;
+    }
+    #content-container {
+      width: 60%;
+      height: 100vh;
+      border-left: 2px solid #4a4e69;
+      box-sizing: border-box;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+    }
+    h1 {
+      margin-top: 0;
+      color: #e94560;
+    }
+    iframe {
+      flex-grow: 1;
+      width: 100%;
+      border: none;
+      border-radius: 10px;
+      background-color: #fff;
+    }
+  </style>
+</head>
+<body>
+  <div id="canvas-container"></div>
+  <div id="content-container">
+    <h1 id="week-title">時光記憶圖譜 - 請選擇週次</h1>
+    <iframe id="content-frame" src="about:blank"></iframe>
+  </div>
+  <script src="sketch.js"></script>
+</body>
+</html>
